@@ -20,6 +20,8 @@ Clone the following packages from GitHub:
 
 Make sure you have all required dependencies installed:
 
+  `$cd ~/catkin_ws`
+
   `$rosdep install --from-paths src --ignore-src --rosdistro indigo -y`
 
 # Run the Human Aware Navigation 
