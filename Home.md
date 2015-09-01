@@ -24,6 +24,10 @@ Make sure you have all required dependencies installed:
 
   `$rosdep install --from-paths src --ignore-src --rosdistro indigo -y`
 
+Now compile:
+
+  `$catkin_make`
+
 # Run the Human Aware Navigation 
 
 If you want to test the social navigation behavior in simulation, first start the gazebo simulator with the turtlebot playground:
