@@ -49,7 +49,7 @@ To change the starting position, run the command with parameters and change them
 
   `$rosrun people_detection fake_detection _x:=-5.74 _y:=-1.1 _phi:=0.0 _vel:=0.4`
 
-Of cause you can also fire up your favourite people detector to detect people in the environment. Make sure it publishes a people_msgs::People message on the "people" topic with velocity information.
+Of cause you can also fire up your favourite people detector to detect people in the environment. Make sure it publishes people_msgs::People messages on the "people" topic with velocity information.
 
 # Configure the Human Aware Navigation
 
