@@ -55,6 +55,8 @@ You should already be able to set goals in rviz and watch the robot navigate aut
 $rosrun people_detection fake_detection
 ```
 
+[[images/human-aware-nav.png]]
+
 To change the starting position, run the command with parameters and change them to your desired velocity and starting position (in map coordinates):
 
 ```
