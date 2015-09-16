@@ -1,4 +1,4 @@
-There are many parameters that your can use to modify the behavior of the lattice_planner and the timed_path_follower, see their GitHub pages. To adjust the parameters of the defined social cost function you can use dynamic reconfigure ("dynamic_social_costmap").
+There are many parameters that your can use to modify the behavior of the [global planner](https://github.com/marinaKollmitz/lattice_planner) and the [local planner](https://github.com/marinaKollmitz/timed_path_follower.git) used in this human-aware navigation framework, see their GitHub pages for more detail. To adjust the parameters of the defined social cost function you can use dynamic reconfigure ("dynamic_social_costmap").
 
 You can also use your own fancy people prediction algorithms or social cost models inside the human-aware-navigation framework. 
 
