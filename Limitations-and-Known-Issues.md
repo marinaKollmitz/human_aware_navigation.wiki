@@ -1,1 +1,3 @@
-in progress
+The human-aware navigation framework relies on the lattice_planner and the timed_path_follower as global and local planners. The limitations of the [lattice_planner](https://github.com/marinaKollmitz/lattice_planner/wiki/Limitations-and-Known-Issues) and the [path_follower](https://github.com/marinaKollmitz/timed_path_follower/wiki/Limitations-and-Known-Issues) are summarized in the wikis on their Github pages. 
+
+The provided human-aware navigation system can plan paths for multiple detected people, but is not designed for multiple pose hypothesis for one person (for example by scaling the social cost model according to a confidence value of a hypothesis). However, if you would like this feature, you can write your own dynamic layers plugin like described [here](https://github.com/marinaKollmitz/human_aware_navigation/wiki/Configure-the-Human-Aware-Navigation).
